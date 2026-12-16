@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
   "sourceUrl": "https://iskoran.com/nba/standings/",
-  "lastUpdated": "2026-12-13T06:58:47+08:00",
+  "lastUpdated": "2026-12-17T01:51:02+08:00",
   "snapshots": [
     {
       "date": "2026-11-05",
@@ -5764,6 +5764,172 @@
         "SAC": {
           "wins": 3,
           "losses": 20
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "E": [
+        "BOS",
+        "MIA",
+        "PHI",
+        "DET",
+        "ATL",
+        "ORL",
+        "NYK",
+        "TOR",
+        "IND",
+        "CHI",
+        "CLE",
+        "BKN",
+        "WAS",
+        "CHA",
+        "MIL"
+      ],
+      "W": [
+        "SAS",
+        "LAL",
+        "MIN",
+        "HOU",
+        "MEM",
+        "DAL",
+        "DEN",
+        "POR",
+        "GSW",
+        "OKC",
+        "PHX",
+        "NOP",
+        "UTA",
+        "LAC",
+        "SAC"
+      ],
+      "source": "Iskoran (third-party)",
+      "verification": "third-party",
+      "crossCheck": "not-available",
+      "tieBreaker": "Win percentage, then wins and point differential (publisher policy; not NBA official)",
+      "sourceDate": "2026-12-16",
+      "sourceUrl": "https://iskoran.com/nba/standings/",
+      "retrievedAt": "2026-12-17T01:51:02+08:00",
+      "records": {
+        "BOS": {
+          "wins": 19,
+          "losses": 8
+        },
+        "MIA": {
+          "wins": 17,
+          "losses": 8
+        },
+        "PHI": {
+          "wins": 18,
+          "losses": 9
+        },
+        "DET": {
+          "wins": 15,
+          "losses": 10
+        },
+        "ATL": {
+          "wins": 15,
+          "losses": 10
+        },
+        "ORL": {
+          "wins": 13,
+          "losses": 11
+        },
+        "NYK": {
+          "wins": 14,
+          "losses": 12
+        },
+        "TOR": {
+          "wins": 10,
+          "losses": 15
+        },
+        "IND": {
+          "wins": 10,
+          "losses": 15
+        },
+        "CHI": {
+          "wins": 10,
+          "losses": 15
+        },
+        "CLE": {
+          "wins": 10,
+          "losses": 16
+        },
+        "BKN": {
+          "wins": 9,
+          "losses": 16
+        },
+        "WAS": {
+          "wins": 9,
+          "losses": 17
+        },
+        "CHA": {
+          "wins": 7,
+          "losses": 17
+        },
+        "MIL": {
+          "wins": 5,
+          "losses": 22
+        },
+        "SAS": {
+          "wins": 22,
+          "losses": 6
+        },
+        "LAL": {
+          "wins": 19,
+          "losses": 6
+        },
+        "MIN": {
+          "wins": 20,
+          "losses": 7
+        },
+        "HOU": {
+          "wins": 19,
+          "losses": 7
+        },
+        "MEM": {
+          "wins": 18,
+          "losses": 9
+        },
+        "DAL": {
+          "wins": 14,
+          "losses": 10
+        },
+        "DEN": {
+          "wins": 14,
+          "losses": 10
+        },
+        "POR": {
+          "wins": 15,
+          "losses": 11
+        },
+        "GSW": {
+          "wins": 14,
+          "losses": 11
+        },
+        "OKC": {
+          "wins": 13,
+          "losses": 12
+        },
+        "PHX": {
+          "wins": 11,
+          "losses": 14
+        },
+        "NOP": {
+          "wins": 8,
+          "losses": 19
+        },
+        "UTA": {
+          "wins": 7,
+          "losses": 20
+        },
+        "LAC": {
+          "wins": 5,
+          "losses": 19
+        },
+        "SAC": {
+          "wins": 3,
+          "losses": 21
         }
       }
     }
